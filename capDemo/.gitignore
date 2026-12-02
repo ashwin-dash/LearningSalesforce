@@ -46,3 +46,6 @@ $RECYCLE.BIN/
 **/__pycache__/
 **/.venv/
 **/venv/
+
+# Broken metadata from org retrieve (unlabeled layouts)
+**/layouts/*MISSING LABEL*

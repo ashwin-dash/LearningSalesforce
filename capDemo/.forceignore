@@ -12,3 +12,6 @@ package.xml
 **/__tests__/**
 
 node_modules/
+
+# Broken metadata from org retrieve (unlabeled layouts)
+**/layouts/*MISSING LABEL*
